@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Paylocity Time Clocks](https://www.paylocity.com/)**  
-
-  Cloud-based HR and payroll platform with built-in time tracking, geofencing, biometric clock-in options, and automatic PTO/accrual syncing; pricing is quote-based and scales per employee .
-
-
-
-- **[Homebase](https://www.joinhomebase.com/)**  
-
-  Free time clock app for small businesses with basic scheduling and time tracking on the Basic plan (up to 10 employees, 1 location); paid tiers add advanced scheduling, team communication, and payroll add-ons .
-
-
-
-- **[Deputy](https://www.deputy.com/)**  
-
-  All-in-one scheduling, time tracking, HR, and payroll platform; emphasizes shift swapping, leave management, and payroll integration (Deputy Payroll enabled by Paycor) for hourly workforces .
-
-
-
-- **[When I Work](https://wheniwork.com/)**  
-
-  Employee scheduling and time clock app popular in restaurants and hospitality; includes open shift coverage, shift swapping, break tracking, tip reporting, and payroll integrations .
-
-
-
-- **[QuickBooks Time](https://quickbooks.intuit.com/time-tracking/)**  
-
-  Intuit's time tracking solution with mobile app, kiosk mode, geofencing, project tracking, and direct sync to QuickBooks payroll; per-user pricing with multiple tiers (Time Premium, Elite, Workforce plans) .
-
-
-
-- **[Buddy Punch](https://buddypunch.com/)**  
-
-  Time clock with photo verification, geofencing, drag-and-drop scheduling, PTO accruals, and payroll integrations (QuickBooks, ADP, Gusto, Paylocity); supports kiosk mode and mobile clock-in .
-
-
-
-- **[Jibble](https://www.jibble.io/)**  
-
-  Free time tracking for unlimited users with face recognition, selfie capture, geofencing, GPS stamping, NFC/PIN verification, offline mode, and integrations with Slack, Teams, Xero, and QuickBooks .
-
-
-
-- **[Connecteam](https://connecteam.com/)**  
-
-  Employee management app with time clock, geolocation/geofencing, job scheduling, payroll reminders, break management, and timesheet exports (Excel/PDF); designed for deskless and mobile teams .
-
-
-
-- **[ClockShark](https://www.clockshark.com/)**  
-
-  Field service-focused time tracking with GPS, job costing, drag-and-drop scheduling, PTO tracking, and payroll integrations; pricing starts at $42/month base + $9.50/user/month with a 3-year contract term .
-
-
-
-- **[TimeStation](https://www.mytimestation.com/)**  
-
-  Cloud-based time and attendance system using Fast-Scan technology for sub-second punch-in/out; works offline, supports GPS tagging, multiple locations, and employee self-service portal .
+| Product | Description | Starting Tier Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Paylocity Time Clocks](https://www.paylocity.com/)** | Cloud-based HR and payroll platform with built-in time tracking, geofencing, biometric clock-in options, and automatic PTO/accrual syncing. | ~$22–$32/employee/mo (reported mid-market PEPM bundle avg; basic bundles from upper teens–low $20s PEPM + 10–20% annual contract setup fee) | Custom live product demo upon sales consultation only (no permanent free tier or self-serve trial due to payroll/tax configuration) |
+| **[Homebase](https://www.joinhomebase.com/)** | Time clock, scheduling, and team communication app built for hourly small businesses and multi-location teams. | $30/mo per location ($24/mo billed annually) on Essentials for unlimited employees (Plus $70/mo; All-in-One $120/mo; Payroll add-on $49/mo + $6/employee) | Free forever Basic plan capped at 1 location and up to 10 employees; plus 14-day free trial of All-in-One plan (no credit card required) |
+| **[Deputy](https://www.deputy.com/)** | All-in-one scheduling, time tracking, HR, and payroll platform emphasizing shift swapping, demand forecasting, and leave compliance. | $5.00/user/mo on Lite ($30/mo minimum monthly invoice; Core $6.50/user/mo; Pro $9.00/user/mo) | 31-day free trial with full platform access (no credit card required; no permanent free tier after trial expires) |
+| **[When I Work](https://wheniwork.com/)** | Employee scheduling and time clock app popular in retail and hospitality with open shift coverage, break tracking, and tip reporting. | $2.50/user/mo on Single Location / Essentials (Multiple Locations / Pro $5.00/user/mo; Premium $8.00/user/mo) | 14-day free trial with full access to scheduling, time tracking, and messaging (no credit card required; no permanent free plan) |
+| **[QuickBooks Time](https://quickbooks.intuit.com/time-tracking/)** | Intuit's time tracking solution with mobile app, kiosk mode, geofencing, project tracking, and direct sync to QuickBooks payroll. | $20/mo base fee + $10/user/mo on Time Premium (Time Elite $40/mo base + $12/user/mo) | 30-day free trial covering base fee and full Premium/Elite features (no permanent free plan; auto-bills after 30 days unless canceled) |
+| **[Buddy Punch](https://buddypunch.com/)** | Time clock with photo verification, geofencing, drag-and-drop scheduling, PTO accruals, and payroll integrations (QuickBooks, ADP, Gusto). | $19/mo base fee + $3.00–$4.99/user/mo on Starter (annual vs. monthly; Pro $19/mo base + $4.00–$6.99/user/mo) | 14-day free trial with full access (no credit card required; admin profiles are free; no permanent free plan) |
+| **[Jibble](https://www.jibble.io/)** | Workforce time tracking with face recognition, selfie capture, geofencing, GPS stamping, NFC/PIN verification, and offline mode. | $4.49/user/mo billed annually ($5.99/user/mo monthly) on Premium (Ultimate $7.99/user/mo annual) | Free forever plan for unlimited users (includes selfie/GPS tracking; capped at up to 2 geofences, basic schedules, and standard leave policies) |
+| **[Connecteam](https://connecteam.com/)** | Deskless employee management app with time clock, geofencing, job scheduling, break management, and Excel/PDF timesheet exports. | $29/mo for first 30 users on Basic (billed annually; +$0.50–$0.80/extra user/mo per hub; Advanced $49/mo; Expert $99/mo) | Free forever Small Business plan up to 10 users with full hub access; Limited free plan up to 30 users with restricted basic tools |
+| **[ClockShark](https://www.clockshark.com/)** | Field service-focused time tracking with GPS, job costing, drag-and-drop scheduling, PTO tracking, and payroll integrations. | $40–$42/mo base fee + $9.50/user/mo on Standard (Pro $63/mo base + $11.50/user/mo) | 14-day free trial with full Pro plan access including job costing and geofencing (no credit card required; no permanent free plan) |
+| **[TimeStation](https://www.mytimestation.com/)** | Cloud-based time and attendance system using Fast-Scan technology for sub-second punch-in/out with offline mode and GPS tagging. | $19.95/mo for up to 20 employees & 2 admins (50 employees $29.95/mo; 100 employees $39.95/mo; 10% off annual) | Free forever plan capped at up to 10 employees and 2 administrators (unlimited devices/departments); plus 30-day free trial on paid tiers |
 
 
 

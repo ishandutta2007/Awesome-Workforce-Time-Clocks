@@ -30,6 +30,8 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## Table of Contents
 
+- [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
+
 - [SaaS/Hosted Platforms](#saas-hosted-platforms)
 
 - [Open-Source GitHub Projects](#open-source-github-projects)
@@ -37,6 +39,12 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [How to Contribute](#how-to-contribute)
 
 - [Disclaimer](#disclaimer)
+
+
+
+## Sector Overview & Market Dynamics
+
+The global time and attendance software market is estimated at **$3.5B–$4.65B in 2026** (within the broader **$10.6B–$13.1B** workforce management software sector), growing steadily on cloud, mobile geofencing, and biometric adoption. Market structure is **moderately fragmented overall—not winner-take-all**: the SMB and frontline/field-service tiers are highly competitive across many specialized SaaS and open-source tools, while enterprise deployments lean moderately concentrated around major HCM and payroll suites.
 
 
 

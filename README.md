@@ -67,45 +67,55 @@ The global time and attendance software market is estimated at **$3.5B–$4.65B 
 
 ## Open-Source GitHub Projects
 
+- **[Solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
+  Modern self-hosted open-source time-tracking application (AGPL-3.0) built with Laravel and Vue/Inertia; supports teams, projects, tasks, billable rates, time rounding, and multi-organization reporting.
 
+- **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  Comprehensive open-source HR and payroll platform (GPL-3.0) featuring employee check-in/check-out, shift management, biometric device sync, geolocation attendance, leave tracking, and mobile PWA support.
 
-- **[TimeTrack](https://github.com/OpenDucks/timetrack)**  
+- **[Ever Gauzy](https://github.com/ever-co/ever-gauzy)** [![GitHub stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers)  
+  Open-source business management platform (AGPL-3.0) combining ERP, CRM, HRM, and project management; includes time tracking, attendance, employee management, multi-organization support, and role-based permissions.
 
-  PHP-based time recording tool for small enterprises with vacation and sickness reporting, LDAP authentication, NFC login support, email notifications, PDF/CSV export, and Docker deployment; EN/DE/NL language support .
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+  Established web-based multi-user time-tracking and timesheet application (AGPL-3.0) with customer/project tracking, working-time compliance plugins, invoicing, exports, and Docker deployment.
 
+- **[Attendify](https://github.com/AhmadHassan-BTed/Attendify)** [![GitHub stars](https://img.shields.io/github/stars/AhmadHassan-BTed/Attendify?style=social&color=white)](https://github.com/AhmadHassan-BTed/Attendify/stargazers)  
+  Attendance and leave management portal (MIT) built with PHP, MySQL, and ag-Grid for tracking daily check-ins, leave approvals, and tabular workforce attendance logs.
 
+- **[Timestrap](https://github.com/overshard/timestrap-django)** [![GitHub stars](https://img.shields.io/github/stars/overshard/timestrap-django?style=social&color=white)](https://github.com/overshard/timestrap-django/stargazers)  
+  Self-hosted team time tracking and timesheet system (BSD-2-Clause) built on Django with REST APIs, multi-format exports, and customizable reporting workflows.
 
-- **[Horilla HRMS](https://github.com/horilla/horilla-hr)**  
+- **[Traggo](https://github.com/traggo/server)** [![GitHub stars](https://img.shields.io/github/stars/traggo/server?style=social&color=white)](https://github.com/traggo/server/stargazers)  
+  Lightweight self-hosted tag-based time-tracking server (GPL-3.0) written in Go with a React dashboard, calendar/timeline views, and low-footprint Docker hosting.
 
-  Comprehensive open-source HR management system (LGPL-2.1) with attendance and time tracking, biometric integration, leave management, project timesheets, geofencing and face detection add-ons, REST API, and mobile app support; Docker image available .
+- **[Horilla HRMS](https://github.com/horilla/horilla-hr)** [![GitHub stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
+  Full-featured open-source HR management system (LGPL-2.1) with attendance and time tracking, biometric integration, leave management, project timesheets, geofencing and face detection add-ons, REST API, and Docker support.
 
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+  Enterprise-ready open-source HRM system (GPL-3.0) offering time and attendance modules, punch-in/out records, employee timesheets, leave management, and employee self-service.
 
+- **[TimeTracker](https://github.com/DRYTRIX/TimeTracker)** [![GitHub stars](https://img.shields.io/github/stars/DRYTRIX/TimeTracker?style=social&color=white)](https://github.com/DRYTRIX/TimeTracker/stargazers)  
+  Self-hosted time tracking and invoicing platform (GPL-3.0) for teams and freelancers featuring timers, project hours, PDF reports, and Peppol e-invoicing.
 
-- **[Ever Gauzy](https://github.com/ever-co/ever-gauzy)**  
+- **[HR Management & Geo-Attendance System](https://github.com/MadhavPruthi/HR-Management-and-Geo-Attendance-System)** [![GitHub stars](https://img.shields.io/github/stars/MadhavPruthi/HR-Management-and-Geo-Attendance-System?style=social&color=white)](https://github.com/MadhavPruthi/HR-Management-and-Geo-Attendance-System/stargazers)  
+  Location-based employee attendance system (Apache-2.0) using geofencing verification for mobile and field workforce check-ins.
 
-  Open-source business management platform combining ERP, CRM, HRM, and project management; includes time tracking, attendance, employee management, and project tracking with multi-organization support and role-based permissions .
+- **[ZKTeco Protocol](https://github.com/adrobinoga/zk-protocol)** [![GitHub stars](https://img.shields.io/github/stars/adrobinoga/zk-protocol?style=social&color=white)](https://github.com/adrobinoga/zk-protocol/stargazers)  
+  Reverse-engineered protocol specification and tooling for integrating physical ZKTeco biometric and RFID wall-mounted time-clock terminals into custom attendance backends.
 
+- **[Anuko Time Tracker](https://github.com/anuko/timetracker)** [![GitHub stars](https://img.shields.io/github/stars/anuko/timetracker?style=social&color=white)](https://github.com/anuko/timetracker/stargazers)  
+  Classic open-source PHP/MySQL web time-tracking system supporting multi-user timesheets, attendance logs, role permissions, and CSV/XML exports.
 
+- **[Odoo Timesheet Addons (OCA)](https://github.com/OCA/timesheet)** [![GitHub stars](https://img.shields.io/github/stars/OCA/timesheet?style=social&color=white)](https://github.com/OCA/timesheet/stargazers)  
+  Community-maintained Odoo Community Association (OCA) addons extending Odoo's employee timesheet, attendance, and project time-logging capabilities.
 
-- **[OfficeHQ](https://github.com/aashishbharti04/officehq)**  
+- **[TimeTrack](https://github.com/OpenDucks/timetrack)** [![GitHub stars](https://img.shields.io/github/stars/OpenDucks/timetrack?style=social&color=white)](https://github.com/OpenDucks/timetrack/stargazers)  
+  PHP-based time recording tool (GPL-3.0) for small enterprises with vacation and sickness reporting, LDAP authentication, NFC login support, email notifications, PDF/CSV export, and Docker deployment (EN/DE/NL).
 
-  Local-first, browser-based office manager (MIT) with clock-in/clock-out, team directory, leave requests, and attendance dashboard; runs entirely in localStorage with no backend, no signup, and JSON export/import for data portability .
+- **[OfficeHQ](https://github.com/aashishbharti04/officehq)** [![GitHub stars](https://img.shields.io/github/stars/aashishbharti04/officehq?style=social&color=white)](https://github.com/aashishbharti04/officehq/stargazers)  
+  Local-first, browser-based office manager (MIT) with clock-in/clock-out, team directory, leave requests, and attendance dashboard; runs entirely in `localStorage` with zero backend and JSON export/import.
 
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **Kimai** — Established open-source time tracking application with customer/project tracking, invoicing, and reporting; widely used by freelancers and agencies (not listed in search results but a prominent project in this space).
-
-- **OrangeHRM** — Open-source HR management system with time and attendance modules, leave management, and employee self-service; available in a free Community edition.
-
-- **SimpleTimeClock** — Lightweight self-hosted time clock solutions available on GitHub for small teams seeking minimal overhead.
-
-
-
-**Frameworks for building custom systems**: Combine **TimeTrack** for a straightforward PHP-based time clock with NFC/LDAP support, **Horilla HRMS** for a full HR suite with biometric and geofencing add-ons, and **OfficeHQ** for a zero-infrastructure local-first option. For broader business management, **Ever Gauzy** integrates time tracking with CRM and project management. Use **Docker** for reproducible deployment of TimeTrack and Horilla.
+**Frameworks for building custom systems**: Combine **Kimai** or **Solidtime** for dedicated self-hosted timesheets, **Frappe HRMS** or **Horilla HRMS** for full HR suites with shift, biometric, and geofencing workflows, **ZKTeco Protocol** for hardware terminal integration, and **OfficeHQ** for a zero-infrastructure local-first option. For broader ERP/CRM + time tracking, **Ever Gauzy** covers multi-org operations, while **Docker** enables reproducible deployment across most of these stacks.
 
 
 

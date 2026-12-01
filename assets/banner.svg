@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Workforce Time Clocks Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="55%" stop-color="#111C33" />
+      <stop offset="100%" stop-color="#0D253F" />
+    </linearGradient>
+
+    <linearGradient id="accentCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.05" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.05" />
+    </linearGradient>
+
+    <radialGradient id="glowOrb" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0" />
+    </radialGradient>
+
+    <clipPath id="bannerClip">
+      <rect width="1200" height="320" rx="18" ry="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#bannerClip)">
+    <!-- Layer 1: Background & Ambient Glows -->
+    <rect width="1200" height="320" fill="url(#bgGrad)" />
+
+    <circle cx="990" cy="155" r="220" fill="url(#glowOrb)">
+      <animate attributeName="r" values="200;240;200" dur="7s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="200" cy="280" r="180" fill="url(#glowEmerald)">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="6s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Subtle Perspective Grid -->
+    <g stroke="#38BDF8" stroke-opacity="0.08" stroke-width="1">
+      <line x1="0" y1="64" x2="1200" y2="64" />
+      <line x1="0" y1="128" x2="1200" y2="128" />
+      <line x1="0" y1="192" x2="1200" y2="192" />
+      <line x1="0" y1="256" x2="1200" y2="256" />
+      <line x1="150" y1="0" x2="150" y2="320" />
+      <line x1="300" y1="0" x2="300" y2="320" />
+      <line x1="450" y1="0" x2="450" y2="320" />
+      <line x1="600" y1="0" x2="600" y2="320" />
+      <line x1="750" y1="0" x2="750" y2="320" />
+      <line x1="900" y1="0" x2="900" y2="320" />
+      <line x1="1050" y1="0" x2="1050" y2="320" />
+    </g>
+
+    <!-- Layer 2: Dynamic Shift-Flow Waves (strictly background) -->
+    <path d="M0,275 Q220,245 450,275 T900,270 T1200,260" fill="none" stroke="url(#waveGrad)" stroke-width="2.5">
+      <animate attributeName="d"
+        values="M0,275 Q220,245 450,275 T900,270 T1200,260;
+                M0,265 Q240,295 480,262 T930,278 T1200,270;
+                M0,275 Q220,245 450,275 T900,270 T1200,260"
+        dur="9s" repeatCount="indefinite" />
+    </path>
+    <path d="M0,292 Q280,312 560,285 T1000,296 T1200,285" fill="none" stroke="#818CF8" stroke-opacity="0.24" stroke-width="1.8">
+      <animate attributeName="d"
+        values="M0,292 Q280,312 560,285 T1000,296 T1200,285;
+                M0,285 Q260,265 540,295 T980,280 T1200,295;
+                M0,292 Q280,312 560,285 T1000,296 T1200,285"
+        dur="11s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Layer 3: Animated Right-Side Workforce Clock & Telemetry Cards (kept away from text area) -->
+    <g transform="translate(1005, 160)">
+      <!-- Pulsing Radar Ring -->
+      <circle cx="0" cy="0" r="88" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.45">
+        <animate attributeName="r" values="84;106;84" dur="4s" repeatCount="indefinite" />
+        <animate attributeName="stroke-opacity" values="0.5;0.05;0.5" dur="4s" repeatCount="indefinite" />
+      </circle>
+
+      <!-- Outer Dashed Rotating Dial -->
+      <circle cx="0" cy="0" r="96" fill="none" stroke="#818CF8" stroke-width="2" stroke-dasharray="10 14" stroke-opacity="0.55">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="36s" repeatCount="indefinite" />
+      </circle>
+
+      <!-- Clock Face -->
+      <circle cx="0" cy="0" r="76" fill="#0F172A" fill-opacity="0.92" stroke="url(#accentCyan)" stroke-width="3" />
+      <circle cx="0" cy="0" r="64" fill="none" stroke="#334155" stroke-width="1" />
+
+      <!-- Hour Tick Marks -->
+      <g stroke="#94A3B8" stroke-width="2.5" stroke-linecap="round">
+        <line x1="0" y1="-64" x2="0" y2="-54" />
+        <line x1="64" y1="0" x2="54" y2="0" />
+        <line x1="0" y1="64" x2="0" y2="54" />
+        <line x1="-64" y1="0" x2="-54" y2="0" />
+      </g>
+      <g stroke="#475569" stroke-width="1.5" stroke-linecap="round">
+        <line x1="32" y1="-55" x2="28" y2="-48" />
+        <line x1="55" y1="-32" x2="48" y2="-28" />
+        <line x1="55" y1="32" x2="48" y2="28" />
+        <line x1="32" y1="55" x2="28" y2="48" />
+        <line x1="-32" y1="55" x2="-28" y2="48" />
+        <line x1="-55" y1="32" x2="-48" y2="28" />
+        <line x1="-55" y1="-32" x2="-48" y2="-28" />
+        <line x1="-32" y1="-55" x2="-28" y2="-48" />
+      </g>
+
+      <!-- Hour Hand -->
+      <line x1="0" y1="4" x2="0" y2="-32" stroke="#E2E8F0" stroke-width="4.5" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="45 0 0" to="405 0 0" dur="60s" repeatCount="indefinite" />
+      </line>
+
+      <!-- Minute Hand -->
+      <line x1="0" y1="6" x2="0" y2="-48" stroke="#38BDF8" stroke-width="3" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="12s" repeatCount="indefinite" />
+      </line>
+
+      <!-- Second Sweeper -->
+      <line x1="0" y1="10" x2="0" y2="-54" stroke="#34D399" stroke-width="1.6" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="4s" repeatCount="indefinite" />
+      </line>
+
+      <!-- Center Pin -->
+      <circle cx="0" cy="0" r="5" fill="#34D399" />
+    </g>
+
+    <!-- Animated Floating Status Cards (right-center zone x=790..905, never touching title area) -->
+    <g>
+      <g transform="translate(795, 58)">
+        <animateTransform attributeName="transform" type="translate" values="795,58; 795,52; 795,58" dur="4.5s" repeatCount="indefinite" />
+        <rect width="128" height="36" rx="10" fill="#1E293B" fill-opacity="0.92" stroke="#38BDF8" stroke-opacity="0.55" stroke-width="1.2" />
+        <circle cx="16" cy="18" r="4.5" fill="#34D399">
+          <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite" />
+        </circle>
+        <text x="28" y="22" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">GPS Geofence</text>
+      </g>
+
+      <g transform="translate(778, 142)">
+        <animateTransform attributeName="transform" type="translate" values="778,142; 778,148; 778,142" dur="5.2s" repeatCount="indefinite" />
+        <rect width="136" height="36" rx="10" fill="#1E293B" fill-opacity="0.92" stroke="#818CF8" stroke-opacity="0.55" stroke-width="1.2" />
+        <circle cx="16" cy="18" r="4.5" fill="#818CF8" />
+        <text x="28" y="22" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">Shift Scheduling</text>
+      </g>
+
+      <g transform="translate(798, 226)">
+        <animateTransform attributeName="transform" type="translate" values="798,226; 798,220; 798,226" dur="4.8s" repeatCount="indefinite" />
+        <rect width="132" height="36" rx="10" fill="#1E293B" fill-opacity="0.92" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.2" />
+        <circle cx="16" cy="18" r="4.5" fill="#38BDF8" />
+        <text x="28" y="22" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#E2E8F0">Biometric Sync</text>
+      </g>
+    </g>
+
+    <!-- Layer 4: FOREGROUND Title & Subtitle Panel (always on top, guaranteed unobstructed) -->
+    <g id="foreground-typography">
+      <rect x="44" y="42" width="700" height="236" rx="16" fill="#090F1E" fill-opacity="0.88" stroke="#1E293B" stroke-width="1.5" />
+      <rect x="44" y="42" width="6" height="236" rx="3" fill="url(#accentCyan)" />
+
+      <!-- Top Tag Pill -->
+      <rect x="74" y="64" width="236" height="26" rx="13" fill="#0F2942" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1" />
+      <text x="90" y="81" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.1" fill="#38BDF8">CURATED SAAS &amp; OSS DIRECTORY</text>
+
+      <!-- Main Title -->
+      <text x="74" y="138" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="42" font-weight="800" fill="#FFFFFF">Awesome Workforce</text>
+      <text x="74" y="186" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="42" font-weight="800" fill="url(#accentCyan)">Time Clocks</text>
+
+      <!-- Subtitle -->
+      <text x="74" y="224" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="500" fill="#CBD5E1">Employee Time Tracking, Attendance Management, Shift Scheduling</text>
+      <text x="74" y="248" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="500" fill="#94A3B8">&amp; Self-Hosted Open-Source Payroll Integrations</text>
+    </g>
+
+    <!-- Outer Crisp Border -->
+    <rect x="1" y="1" width="1198" height="318" rx="17" ry="17" fill="none" stroke="#334155" stroke-opacity="0.7" stroke-width="2" />
+  </g>
+</svg>

@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Workforce Time Clocks Banner" width="100%" />
+</p>
+
 # Awesome Workforce Time Clocks
 
 > **Curated Directory of the Best Employee Time Clock Software, Attendance Management Platforms & Self-Hosted Open-Source Time Tracking Tools**

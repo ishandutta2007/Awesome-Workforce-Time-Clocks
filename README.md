@@ -1,43 +1,25 @@
-# Awesome-Workforce-Time-Clocks
+# Awesome Workforce Time Clocks
 
-## Top Workforce Time Clocks Ecosystem
+> **Curated Directory of the Best Employee Time Clock Software, Attendance Management Platforms & Self-Hosted Open-Source Time Tracking Tools**
 
+*Focused on Employee Time Tracking, Shift Scheduling, Biometric & Geofencing Attendance, Automated Timesheets, and Payroll Integration*  
+**Last updated: December 2026**
 
+This curated guide compares leading **cloud SaaS workforce time clock platforms** and **self-hosted open-source time tracking projects on GitHub**. Whether you manage hourly retail staff, field service crews, or distributed teams, these digital clock-in/clock-out systems replace paper timesheets, prevent time theft (buddy punching), automate overtime and break compliance, and sync directly with payroll.
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
+**Included SaaS & Open-Source Leaders**: Compare commercial platforms like **QuickBooks Time**, **Paylocity**, **Deputy**, **Connecteam**, **Homebase**, **When I Work**, **Jibble**, **ClockShark**, **Buddy Punch**, and **TimeStation** alongside top open-source alternatives including **Solidtime**, **Frappe HRMS**, **Ever Gauzy**, **Kimai**, **Horilla HRMS**, and **OrangeHRM**.
 
-*Focused on Employee Time Tracking, Attendance & Scheduling*  
+**Why Open-Source & Self-Hosted Time Clocks?** For small businesses, agencies, and engineering teams, self-hosted employee time tracking delivers full data ownership, Docker-ready deployment, customizable LDAP/SSO/biometric hardware integrations, and zero per-user SaaS lock-in.
 
-**Last updated: March 2026**
-
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Workforce Time Clocks**. These tools help businesses track employee hours, manage schedules, prevent time theft, and streamline payroll—replacing paper timesheets and manual calculations with digital clock-in/out systems, geofencing, and payroll integrations.
-
-
-
-**Examples** include Paylocity Time Clocks, Homebase, Deputy, When I Work, QuickBooks Time, Buddy Punch, Jibble, Connecteam, ClockShark, TimeStation, and their open-source equivalents (the category leaders and notable projects).
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting time tracking, transparent attendance workflows, and privacy-respecting workforce management—ideal for small businesses, agencies, and developers building vendor-neutral time clock systems without per-user SaaS pricing or data lock-in.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
+Contributions welcome! Open a pull request to add or update workforce time clock tools. Keep descriptions factual and link to official documentation or GitHub repositories.
 
 ## Table of Contents
 
 - [Sector Overview & Market Dynamics](#sector-overview--market-dynamics)
-
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-
+- [SaaS/Hosted Platforms](#saashosted-platforms)
 - [Open-Source GitHub Projects](#open-source-github-projects)
-
+- [Choosing the Right Time Clock Software (FAQ)](#choosing-the-right-time-clock-software-faq)
 - [How to Contribute](#how-to-contribute)
-
 - [Disclaimer](#disclaimer)
 
 
@@ -118,6 +100,12 @@ The global time and attendance software market is estimated at **$3.5B–$4.65B 
 **Frameworks for building custom systems**: Combine **Kimai** or **Solidtime** for dedicated self-hosted timesheets, **Frappe HRMS** or **Horilla HRMS** for full HR suites with shift, biometric, and geofencing workflows, **ZKTeco Protocol** for hardware terminal integration, and **OfficeHQ** for a zero-infrastructure local-first option. For broader ERP/CRM + time tracking, **Ever Gauzy** covers multi-org operations, while **Docker** enables reproducible deployment across most of these stacks.
 
 
+
+## Choosing the Right Time Clock Software (FAQ)
+
+- **What is the best free workforce time clock software?** For SaaS free-forever tiers, **Jibble** offers unlimited users (capped at 2 geofences), **Connecteam** provides full hub access for up to 10 users, and **Homebase** / **TimeStation** offer free-forever plans for up to 10 employees. For zero license cost at any team size, self-host **Kimai**, **Solidtime**, or **Frappe HRMS**.
+- **How do open-source time clocks handle physical biometric or RFID terminals?** Projects like **Frappe HRMS** and **Horilla HRMS** support biometric device synchronization, **TimeTrack** includes NFC login support, and **ZKTeco Protocol** documents direct integration with wall-mounted ZKTeco attendance hardware.
+- **Which time clock platforms best support GPS geofencing for field teams?** Among SaaS platforms, **ClockShark**, **Buddy Punch**, **Connecteam**, **QuickBooks Time**, and **Jibble** specialize in mobile GPS stamping and geofenced clock-ins; on the open-source side, **Frappe HRMS**, **Horilla HRMS**, and **HR Management & Geo-Attendance System** support geolocation workflows.
 
 ## How to Contribute
 

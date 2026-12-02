@@ -2,6 +2,13 @@
   <img src="assets/banner.svg" alt="Awesome Workforce Time Clocks Banner" width="100%" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Workforce-Time-Clocks/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Workforce-Time-Clocks?style=flat-square" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Workforce-Time-Clocks/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Workforce-Time-Clocks?style=flat-square" alt="GitHub Forks" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
 # ⏱️ Awesome Workforce Time Clocks
 
 > **Curated Directory of the Best Employee Time Clock Software, Attendance Management Platforms & Self-Hosted Open-Source Time Tracking Tools**
@@ -119,6 +126,18 @@ This curated guide compares leading **☁️ cloud SaaS workforce time clock pla
 - 🧪 Open-source time tracking projects vary in maturity: **OfficeHQ** stores data in browser `localStorage` and is suited for small teams, not enterprise-scale deployments with compliance needs.
 - 💳 SaaS platforms have their own pricing structures (per-user, per-location, or quote-based) and may require annual contracts; verify current terms before committing.
 - 🔒 Geofencing and GPS tracking features have privacy implications for employees; ensure proper disclosure and consent policies are in place.
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Workforce-Time-Clocks&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Workforce-Time-Clocks&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for visiting **Awesome Workforce Time Clocks**! If you found this curated directory helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your team or community
+- ☕ **Buying a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 

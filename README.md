@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Workforce-Time-Clocks/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Workforce-Time-Clocks?style=flat-square" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Workforce-Time-Clocks/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Workforce-Time-Clocks?style=flat-square" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Workforce-Time-Clocks/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Workforce-Time-Clocks?style=flat-square" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -54,52 +54,52 @@ This curated guide compares leading **☁️ cloud SaaS workforce time clock pla
 
 ## 🔓 Open-Source GitHub Projects
 
-- ⏱️ **[Solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
+- ⏱️ **[Solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub_Stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
   Modern self-hosted open-source time-tracking application (AGPL-3.0) built with Laravel and Vue/Inertia; supports teams, projects, tasks, billable rates, time rounding, and multi-organization reporting.
 
-- 👥 **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- 👥 **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Comprehensive open-source HR and payroll platform (GPL-3.0) featuring employee check-in/check-out, shift management, biometric device sync, geolocation attendance, leave tracking, and mobile PWA support.
 
-- 🏢 **[Ever Gauzy](https://github.com/ever-co/ever-gauzy)** [![GitHub stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers)  
+- 🏢 **[Ever Gauzy](https://github.com/ever-co/ever-gauzy)** [![GitHub_Stars](https://img.shields.io/github/stars/ever-co/ever-gauzy?style=social&color=white)](https://github.com/ever-co/ever-gauzy/stargazers)  
   Open-source business management platform (AGPL-3.0) combining ERP, CRM, HRM, and project management; includes time tracking, attendance, employee management, multi-organization support, and role-based permissions.
 
-- 📊 **[Kimai](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- 📊 **[Kimai](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   Established web-based multi-user time-tracking and timesheet application (AGPL-3.0) with customer/project tracking, working-time compliance plugins, invoicing, exports, and Docker deployment.
 
-- 📅 **[Attendify](https://github.com/AhmadHassan-BTed/Attendify)** [![GitHub stars](https://img.shields.io/github/stars/AhmadHassan-BTed/Attendify?style=social&color=white)](https://github.com/AhmadHassan-BTed/Attendify/stargazers)  
+- 📅 **[Attendify](https://github.com/AhmadHassan-BTed/Attendify)** [![GitHub_Stars](https://img.shields.io/github/stars/AhmadHassan-BTed/Attendify?style=social&color=white)](https://github.com/AhmadHassan-BTed/Attendify/stargazers)  
   Attendance and leave management portal (MIT) built with PHP, MySQL, and ag-Grid for tracking daily check-ins, leave approvals, and tabular workforce attendance logs.
 
-- 🛠️ **[Timestrap](https://github.com/overshard/timestrap-django)** [![GitHub stars](https://img.shields.io/github/stars/overshard/timestrap-django?style=social&color=white)](https://github.com/overshard/timestrap-django/stargazers)  
+- 🛠️ **[Timestrap](https://github.com/overshard/timestrap-django)** [![GitHub_Stars](https://img.shields.io/github/stars/overshard/timestrap-django?style=social&color=white)](https://github.com/overshard/timestrap-django/stargazers)  
   Self-hosted team time tracking and timesheet system (BSD-2-Clause) built on Django with REST APIs, multi-format exports, and customizable reporting workflows.
 
-- 🏷️ **[Traggo](https://github.com/traggo/server)** [![GitHub stars](https://img.shields.io/github/stars/traggo/server?style=social&color=white)](https://github.com/traggo/server/stargazers)  
+- 🏷️ **[Traggo](https://github.com/traggo/server)** [![GitHub_Stars](https://img.shields.io/github/stars/traggo/server?style=social&color=white)](https://github.com/traggo/server/stargazers)  
   Lightweight self-hosted tag-based time-tracking server (GPL-3.0) written in Go with a React dashboard, calendar/timeline views, and low-footprint Docker hosting.
 
-- 🧬 **[Horilla HRMS](https://github.com/horilla/horilla-hr)** [![GitHub stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
+- 🧬 **[Horilla HRMS](https://github.com/horilla/horilla-hr)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
   Full-featured open-source HR management system (LGPL-2.1) with attendance and time tracking, biometric integration, leave management, project timesheets, geofencing and face detection add-ons, REST API, and Docker support.
 
-- 🧩 **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- 🧩 **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Enterprise-ready open-source HRM system (GPL-3.0) offering time and attendance modules, punch-in/out records, employee timesheets, leave management, and employee self-service.
 
-- 🧾 **[TimeTracker](https://github.com/DRYTRIX/TimeTracker)** [![GitHub stars](https://img.shields.io/github/stars/DRYTRIX/TimeTracker?style=social&color=white)](https://github.com/DRYTRIX/TimeTracker/stargazers)  
+- 🧾 **[TimeTracker](https://github.com/DRYTRIX/TimeTracker)** [![GitHub_Stars](https://img.shields.io/github/stars/DRYTRIX/TimeTracker?style=social&color=white)](https://github.com/DRYTRIX/TimeTracker/stargazers)  
   Self-hosted time tracking and invoicing platform (GPL-3.0) for teams and freelancers featuring timers, project hours, PDF reports, and Peppol e-invoicing.
 
-- 📍 **[HR Management & Geo-Attendance System](https://github.com/MadhavPruthi/HR-Management-and-Geo-Attendance-System)** [![GitHub stars](https://img.shields.io/github/stars/MadhavPruthi/HR-Management-and-Geo-Attendance-System?style=social&color=white)](https://github.com/MadhavPruthi/HR-Management-and-Geo-Attendance-System/stargazers)  
+- 📍 **[HR Management & Geo-Attendance System](https://github.com/MadhavPruthi/HR-Management-and-Geo-Attendance-System)** [![GitHub_Stars](https://img.shields.io/github/stars/MadhavPruthi/HR-Management-and-Geo-Attendance-System?style=social&color=white)](https://github.com/MadhavPruthi/HR-Management-and-Geo-Attendance-System/stargazers)  
   Location-based employee attendance system (Apache-2.0) using geofencing verification for mobile and field workforce check-ins.
 
-- 🔌 **[ZKTeco Protocol](https://github.com/adrobinoga/zk-protocol)** [![GitHub stars](https://img.shields.io/github/stars/adrobinoga/zk-protocol?style=social&color=white)](https://github.com/adrobinoga/zk-protocol/stargazers)  
+- 🔌 **[ZKTeco Protocol](https://github.com/adrobinoga/zk-protocol)** [![GitHub_Stars](https://img.shields.io/github/stars/adrobinoga/zk-protocol?style=social&color=white)](https://github.com/adrobinoga/zk-protocol/stargazers)  
   Reverse-engineered protocol specification and tooling for integrating physical ZKTeco biometric and RFID wall-mounted time-clock terminals into custom attendance backends.
 
-- 📋 **[Anuko Time Tracker](https://github.com/anuko/timetracker)** [![GitHub stars](https://img.shields.io/github/stars/anuko/timetracker?style=social&color=white)](https://github.com/anuko/timetracker/stargazers)  
+- 📋 **[Anuko Time Tracker](https://github.com/anuko/timetracker)** [![GitHub_Stars](https://img.shields.io/github/stars/anuko/timetracker?style=social&color=white)](https://github.com/anuko/timetracker/stargazers)  
   Classic open-source PHP/MySQL web time-tracking system supporting multi-user timesheets, attendance logs, role permissions, and CSV/XML exports.
 
-- 📦 **[Odoo Timesheet Addons (OCA)](https://github.com/OCA/timesheet)** [![GitHub stars](https://img.shields.io/github/stars/OCA/timesheet?style=social&color=white)](https://github.com/OCA/timesheet/stargazers)  
+- 📦 **[Odoo Timesheet Addons (OCA)](https://github.com/OCA/timesheet)** [![GitHub_Stars](https://img.shields.io/github/stars/OCA/timesheet?style=social&color=white)](https://github.com/OCA/timesheet/stargazers)  
   Community-maintained Odoo Community Association (OCA) addons extending Odoo's employee timesheet, attendance, and project time-logging capabilities.
 
-- 🪪 **[TimeTrack](https://github.com/OpenDucks/timetrack)** [![GitHub stars](https://img.shields.io/github/stars/OpenDucks/timetrack?style=social&color=white)](https://github.com/OpenDucks/timetrack/stargazers)  
+- 🪪 **[TimeTrack](https://github.com/OpenDucks/timetrack)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenDucks/timetrack?style=social&color=white)](https://github.com/OpenDucks/timetrack/stargazers)  
   PHP-based time recording tool (GPL-3.0) for small enterprises with vacation and sickness reporting, LDAP authentication, NFC login support, email notifications, PDF/CSV export, and Docker deployment (EN/DE/NL).
 
-- 🌐 **[OfficeHQ](https://github.com/aashishbharti04/officehq)** [![GitHub stars](https://img.shields.io/github/stars/aashishbharti04/officehq?style=social&color=white)](https://github.com/aashishbharti04/officehq/stargazers)  
+- 🌐 **[OfficeHQ](https://github.com/aashishbharti04/officehq)** [![GitHub_Stars](https://img.shields.io/github/stars/aashishbharti04/officehq?style=social&color=white)](https://github.com/aashishbharti04/officehq/stargazers)  
   Local-first, browser-based office manager (MIT) with clock-in/clock-out, team directory, leave requests, and attendance dashboard; runs entirely in `localStorage` with zero backend and JSON export/import.
 
 🐳 **Frameworks for building custom systems**: Combine **Kimai** or **Solidtime** for dedicated self-hosted timesheets, **Frappe HRMS** or **Horilla HRMS** for full HR suites with shift, biometric, and geofencing workflows, **ZKTeco Protocol** for hardware terminal integration, and **OfficeHQ** for a zero-infrastructure local-first option. For broader ERP/CRM + time tracking, **Ever Gauzy** covers multi-org operations, while **Docker** enables reproducible deployment across most of these stacks.
